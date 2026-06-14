@@ -11,7 +11,7 @@ The preloader is implemented in `src/component/Preloader.tsx`.
 1. Clone the repository:
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Abhishek-Khanzode/Awwwards-Preloader
 cd home-reveal
 ```
 
